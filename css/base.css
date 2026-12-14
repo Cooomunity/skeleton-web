@@ -1,0 +1,79 @@
+/* tokens */
+:root {
+  --cream: #f6efe4;
+  --ink-dark: #1a1512;
+  --scrim-inner: rgba(0, 0, 0, 0.25);
+  --scrim-outer: rgba(0, 0, 0, 0.8);
+  --cream-subtle: rgba(246, 239, 228, 0.55);
+  --highlight: #b85d19;
+  --cream-muted: rgba(246, 239, 228, 0.78);
+  --cream-border: rgba(246, 239, 228, 0.14);
+  --ink-border: rgba(26, 21, 18, 0.14);
+  --ink-border-strong: rgba(26, 21, 18, 0.22);
+  --ink-muted: rgba(26, 21, 18, 0.78);
+
+  --font-sans: "Montserrat", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --text-hero: clamp(2.75rem, 10vw, 10rem);
+  --subtext-hero: clamp(1.05rem, 1.6vw, 1.5rem);
+  --text-section: clamp(2rem, 4vw, 3.5rem);
+  --text-card-title: clamp(1.5rem, 2.2vw, 2rem);
+  --text-body: 1rem;
+  --text-meta: 0.875rem;
+  --text-eyebrow: 0.75rem;
+
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+  --space-xlg: 4rem;
+  --space-hero-top: 8rem;
+  --logo-height: 2.25rem;
+  --logo-height-sm: 1.5rem;
+}
+
+/* reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ink-dark);
+  color: var(--cream);
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+/* animations */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

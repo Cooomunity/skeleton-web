@@ -1,0 +1,68 @@
+/* scroll snap */
+html { scroll-snap-type: y proximity; }
+
+#hero-box,
+/* story */
+.main-max { scroll-snap-align: start; }
+
+/* hero */
+#hero-box {
+  background-image:
+    radial-gradient(circle, var(--scrim-inner) 35%, var(--scrim-outer) 100%),
+    linear-gradient(90deg, rgba(20, 16, 13, 0.72) 0%, rgba(20, 16, 13, 0.2) 60%, transparent 100%),
+    url("../images/hero-home.jpg");
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 0 var(--space-md);
+  width: 100%;
+}
+
+.main-text { margin-top: var(--space-hero-top); }
+#hero-text { animation: fade-up 0.55s ease both; }
+#hero-subtext {
+  animation: fade-up 0.55s 0.1s ease both;
+  font-size: var(--subtext-hero);
+}
+#hero-cta { animation: fade-up 0.55s 0.2s ease both; }
+
+.main-max {
+  min-height: 100vh;
+  padding: 5.5rem var(--space-md) var(--space-lg);
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  html {
+    scroll-snap-type: none;
+  }
+
+  #hero-box {
+    padding: 0 var(--space-sm) var(--space-lg);
+    min-height: 50vh;
+  }
+
+  .main-text {
+    margin-top: 6.5rem;
+  }
+
+  .main-max {
+    flex-direction: column;
+    min-height: auto;
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .main-max .item {
+    align-self: stretch;
+  }
+
+  .main-max .item:nth-child(2) {
+    order: -1;
+  }
+
+  .main-max .odd-frame {
+    margin-inline: auto;
+    max-height: 45vh;
+    max-width: 380px;
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Becca Café × Bistro</title>
+  <link rel="icon" href="images/favicon/favicon-dark-badge.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="inner-page">
+<header id="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo-flat.svg" alt="Becca Café × Bistro" class="logo-icon">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav aria-label="Main Navigation" class="flex gap-sm font-sans">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="services.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container py-lg">
+      <h1 class="font-serif text-section m-0">Life at <span class="highlight">Becca</span></h1>
+      <p class="text-body mt-sm m-0 measure">Morning light through the timber doors, espresso at the bar, and slow evenings on the Mansasa seaside deck.</p>
+    </section>
+
+    <section class="container py-xlg">
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-card--wide flex-col gap-xs m-0">
+          <div class="photo-card">
+            <img src="images/hero-home.jpg" alt="Evening coffee bar ambiance at Becca Café × Bistro">
+          </div>
+          <figcaption class="text-meta text-muted">Warm light over the bistro counter at dusk.</figcaption>
+        </figure>
+
+        <figure class="gallery-card flex-col gap-xs m-0">
+          <div class="photo-card">
+            <img src="images/bistro-plate.jpg" alt="Bistro plate and iced coffee served at Becca">
+          </div>
+          <figcaption class="text-meta text-muted">Fresh plates and cold coffee ready for the table.</figcaption>
+        </figure>
+
+        <figure class="gallery-card flex-col gap-xs m-0">
+          <div class="photo-card">
+            <img src="images/patio-deck.jpg" alt="Covered outdoor wooden deck seating">
+          </div>
+          <figcaption class="text-meta text-muted">Open-air timber deck shaded for afternoon hangs.</figcaption>
+        </figure>
+
+        <figure class="gallery-card flex-col gap-xs m-0">
+          <div class="photo-card">
+            <img src="images/indoor-bar.jpg" alt="Indoor espresso bar and wooden tables">
+          </div>
+          <figcaption class="text-meta text-muted">Inside the café; wood, warm light, and quiet corners.</figcaption>
+        </figure>
+
+        <figure class="gallery-card flex-col gap-xs m-0">
+          <div class="photo-card">
+            <img src="images/iced-coffee.jpg" alt="Coffee and bistro pairing">
+          </div>
+          <figcaption class="text-meta text-muted">Made to linger over.</figcaption>
+        </figure>
+
+        <figure class="gallery-card gallery-card--wide flex-col gap-xs m-0">
+          <div class="photo-card">
+            <img src="images/hero-about.jpg" alt="Lush greenery and wooden entrance at Becca Café × Bistro">
+          </div>
+          <figcaption class="text-meta text-muted">Our seaside entrance on Mansasa, Tagbilaran.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" class="flex-col">
+      <div id="footer-grid">
+        <div class="item">
+          <img src="images/logo-flat.svg" alt="Becca Café × Bistro" class="logo-icon">
+          <p class="text-meta mt-sm measure-sm">
+            Great coffee, real food, and sunset views on the Mansasa seaside.
+          </p>
+        </div>
+
+        <div class="item">
+          <h2 class="text-eyebrow text-cream-subtle m-0">Visit Us</h2>
+          <p class="text-meta mt-sm">Mansasa Seaside, Tagbilaran</p>
+          <p class="text-meta">Open Daily · 8:00 AM – 10:00 PM</p>
+          <a href="services.html" class="inline-block mt-sm">Book a Table →</a>
+        </div>
+
+        <div class="item">
+          <h2 class="text-eyebrow text-cream-subtle m-0">Explore</h2>
+          <nav aria-label="Footer Navigation" class="flex-col gap-xs mt-sm">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="services.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <div id="footer-bottom">
+        <p class="text-eyebrow text-cream-subtle m-0">&copy; 2026 Becca Café × Bistro. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

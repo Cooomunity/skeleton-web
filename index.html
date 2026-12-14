@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Becca Café × Bistro</title>
+  <link rel="icon" href="images/favicon/favicon-dark-badge.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header id="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo-flat.svg" alt="Becca Café × Bistro" class="logo-icon">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav aria-label="Main Navigation" class="flex gap-sm font-sans">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="services.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- main -->
+  <main>
+<section id="hero-box" class="flex-col">
+      <div class="main-text">
+        <h1 id="hero-text" class="font-serif text-hero text-cream m-0">Flavor <br> That <em>Stays.</em></h1>
+        <p id="hero-subtext" class="text-cream mt-sm">Feels and tastes like home. <br> Specially made for you.</p>
+        <div id="hero-cta" class="flex flex-wrap gap-sm mt-md">
+          <a href="menu.html" class="btn btn--primary">Order Online</a>
+          <a href="services.html" class="btn btn--secondary">Visit the Kitchen</a>
+        </div>
+      </div>
+    </section>
+
+<section class="main-max flex gap-md bg-cream text-ink">
+      <article class="item align-bottom">
+        <div class="odd-frame">
+          <img src="images/bistro-plate.jpg" alt="Becca Café × Bistro dish and coffee" loading="lazy">
+        </div>
+      </article>
+
+      <article class="item align-center">
+        <h2 class="font-serif text-section m-0">Our Bistro, <span class="highlight">Our Rules</span></h2>
+        <p class="text-body mt-sm measure">
+          We’re not a franchise. We’re not chasing trends. Right on the Mansasa seaside, we brew Spanish lattes, pour craft beers, and plate honest bistro fare, from Chorizo Hubad to Dirty Burgers. Great coffee, real food, and sunset views.
+        </p>
+      </article>
+
+      <article class="item align-top">
+        <div class="odd-frame odd-frame--alt">
+          <img src="images/iced-coffee.jpg" alt="Becca Café × Bistro plate and iced drink" loading="lazy">
+        </div>
+      </article>
+    </section>
+  </main>
+
+<footer id="site-footer" class="flex-col">
+    <div id="footer-grid">
+      <div class="item">
+        <img src="images/logo-flat.svg" alt="Becca Café × Bistro" class="logo-icon">
+        <p class="text-meta mt-sm measure-sm">
+          Great coffee, real food, and sunset views on the Mansasa seaside.
+        </p>
+      </div>
+
+      <div class="item">
+        <h2 class="text-eyebrow text-cream-subtle m-0">Visit Us</h2>
+        <p class="text-meta mt-sm">Mansasa Seaside, Tagbilaran</p>
+        <p class="text-meta">Open Daily · 8:00 AM – 10:00 PM</p>
+        <a href="services.html" class="inline-block mt-sm">Book a Table →</a>
+      </div>
+
+      <div class="item">
+        <h2 class="text-eyebrow text-cream-subtle m-0">Explore</h2>
+        <nav aria-label="Footer Navigation" class="flex-col gap-xs mt-sm">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="services.html">Reservations</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+
+    <div id="footer-bottom">
+      <p class="text-eyebrow text-cream-subtle m-0">&copy; 2026 Becca Café × Bistro. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

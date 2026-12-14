@@ -1,0 +1,88 @@
+/* hero */
+.about-herobox {
+  min-height: 50vh;
+  width: 100%;
+}
+
+.about-img {
+  align-items: flex-end;
+  background-image:
+    radial-gradient(circle, var(--scrim-inner) 35%, var(--scrim-outer) 100%),
+    linear-gradient(180deg, rgba(20, 16, 13, 0.35) 0%, rgba(20, 16, 13, 0.2) 45%, rgba(20, 16, 13, 0.85) 100%),
+    url("../images/hero-about.jpg");
+  background-position: center;
+  background-size: cover;
+  flex: 1;
+  padding: var(--space-lg) var(--space-md);
+}
+
+.about-img p {
+  animation: fade-up 0.55s 0.1s ease both;
+}
+
+.about-img h1 {
+  animation: fade-up 0.55s ease both;
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  line-height: 0.95;
+}
+
+/* gallery */
+.about-photo-grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.about-visit-row {
+  align-items: center;
+  display: flex;
+  gap: var(--space-md);
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-sign-card { aspect-ratio: 16 / 10; }
+
+@media (max-width: 768px) {
+  html {
+    scroll-snap-type: none;
+  }
+
+  #hero-box {
+    justify-content: flex-end;
+    min-height: 75svh;
+    padding: 6rem var(--space-sm) var(--space-lg);
+  }
+
+  .main-text {
+    margin-top: 0;
+  }
+
+  .main-max {
+    flex-direction: column;
+    gap: var(--space-md);
+    min-height: auto;
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .main-max .item {
+    align-self: stretch;
+  }
+
+  .main-max .item:nth-child(2) {
+    order: -1;
+  }
+
+  .main-max .odd-frame {
+    margin-inline: auto;
+    max-height: 45vh;
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-photo-grid {
+    grid-template-columns: 1fr;
+  }
+}
