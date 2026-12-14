@@ -44,6 +44,30 @@
 
 .about-sign-card { aspect-ratio: 16 / 10; }
 
+
+@media (max-width: 840px) {
+  .about-herobox {
+    min-height: 20svh;
+  }
+
+  .about-img {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-sm);
+    justify-content: flex-end;
+    padding: 6rem var(--space-sm) var(--space-lg);
+  }
+
+  .about-img .item[aria-hidden="true"] {
+    display: none;
+  }
+
+  .about-img .item {
+    justify-content: flex-start;
+    width: 100%;
+  }
+}
+
 @media (max-width: 768px) {
   html {
     scroll-snap-type: none;
