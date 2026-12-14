@@ -36,26 +36,25 @@
 .about-visit-row {
   align-items: center;
   display: flex;
-  gap: var(--space-md);
-  grid-template-columns: minmax(220px, 320px) 1fr;
   flex-direction: column;
+  gap: var(--space-md);
   justify-content: center;
 }
 
 .about-sign-card { aspect-ratio: 16 / 10; }
 
-
+/* mobile */
 @media (max-width: 840px) {
   .about-herobox {
-    min-height: 20svh;
+    min-height: auto;
   }
 
   .about-img {
     align-items: flex-start;
     flex-direction: column;
-    gap: var(--space-sm);
+    gap: var(--space-xs);
     justify-content: flex-end;
-    padding: 6rem var(--space-sm) var(--space-lg);
+    padding: 4.5rem var(--space-sm) var(--space-md);
   }
 
   .about-img .item[aria-hidden="true"] {
@@ -66,42 +65,13 @@
     justify-content: flex-start;
     width: 100%;
   }
-}
 
-@media (max-width: 768px) {
-  html {
-    scroll-snap-type: none;
+  .about-img h1 {
+    font-size: 2rem;
   }
 
-  #hero-box {
-    justify-content: flex-end;
-    min-height: 75svh;
-    padding: 6rem var(--space-sm) var(--space-lg);
-  }
-
-  .main-text {
-    margin-top: 0;
-  }
-
-  .main-max {
-    flex-direction: column;
-    gap: var(--space-md);
-    min-height: auto;
-    padding: var(--space-lg) var(--space-sm);
-  }
-
-  .main-max .item {
-    align-self: stretch;
-  }
-
-  .main-max .item:nth-child(2) {
-    order: -1;
-  }
-
-  .main-max .odd-frame {
-    margin-inline: auto;
-    max-height: 45vh;
-    max-width: 380px;
+  .about-img p {
+    font-size: var(--text-meta);
   }
 }
 
