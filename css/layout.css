@@ -98,7 +98,14 @@ body.inner-page .logo-icon {
 #site-footer .logo-icon {
   animation: none;
   filter: none;
-  height: var(--logo-height-sm);
+  height: auto;
+  max-height: var(--logo-height-sm);
+  max-width: 100%;
+  width: auto;
+}
+
+#footer-grid .item {
+  min-width: 0;
 }
 
 #footer-grid {
